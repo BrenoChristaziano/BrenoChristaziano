@@ -98,18 +98,3 @@ Meu objetivo é continuar evoluindo como desenvolvedor, aprofundar meus conhecim
 
 <br/>
 <br/>
-
-
-<h2 align="center">📊 Estatísticas do GitHub</h2>
-
-<div align="center">
-  <img
-    height="180"
-    src="https://github-readme-stats.vercel.app/api?username=BrenoChristaziano&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br"
-  />
-
-  <img
-    height="180"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=BrenoChristaziano&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9"
-  />
-</div>
